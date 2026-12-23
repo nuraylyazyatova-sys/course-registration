@@ -7,6 +7,8 @@ class Course:
     def enroll(self, student):
         if student in self.students:
             return False
+        if len(self.students) >= self.seats:
+            return False
         self.students.append(student)
         return True
 
