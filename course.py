@@ -4,3 +4,7 @@ class Course:
         self.seats = seats
         self.students = []
         
+    def enroll(self, student):
+        self.students.append(student)
+        return True
+        
