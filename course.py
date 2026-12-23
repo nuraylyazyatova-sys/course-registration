@@ -1,0 +1,6 @@
+class Course:
+    def __init__(self, title, seats):
+        self.title = title
+        self.seats = seats
+        self.students = []
+        
